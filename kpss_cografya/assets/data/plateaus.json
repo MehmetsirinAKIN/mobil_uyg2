@@ -1,0 +1,59 @@
+{
+  "plateaus": [
+    {
+      "id": 1,
+      "name": "Anadolu Platosu",
+      "region": "İç Anadolu",
+      "latitude": 39.0000,
+      "longitude": 35.0000,
+      "elevation": 1000,
+      "area": 150000,
+      "difficulty": "easy",
+      "description": "Türkiye'nin en büyük platosu"
+    },
+    {
+      "id": 2,
+      "name": "Doğu Anadolu Platosu",
+      "region": "Doğu Anadolu",
+      "latitude": 39.5000,
+      "longitude": 41.0000,
+      "elevation": 2000,
+      "area": 130000,
+      "difficulty": "medium",
+      "description": "Yüksek rakımlı volkanik plato"
+    },
+    {
+      "id": 3,
+      "name": "Uşak Platosu",
+      "region": "Ege",
+      "latitude": 38.6833,
+      "longitude": 29.4000,
+      "elevation": 900,
+      "area": 3500,
+      "difficulty": "hard",
+      "description": "Ege Bölgesi'ndeki önemli plato"
+    },
+    {
+      "id": 4,
+      "name": "Kars Platosu",
+      "region": "Doğu Anadolu",
+      "latitude": 40.6000,
+      "longitude": 43.1000,
+      "elevation": 1800,
+      "area": 8000,
+      "difficulty": "hard",
+      "description": "Soğuk iklimli yüksek plato"
+    },
+    {
+      "id": 5,
+      "name": "Erzurum-Kars Platosu",
+      "region": "Doğu Anadolu",
+      "latitude": 40.0000,
+      "longitude": 42.0000,
+      "elevation": 1900,
+      "area": 25000,
+      "difficulty": "hard",
+      "description": "Doğu Anadolu'nun soğuk platosu"
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "Adana",
+      "region": "Akdeniz",
+      "latitude": 37.0000,
+      "longitude": 35.3213,
+      "population": 2274106,
+      "plateNumber": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 2,
+      "name": "Adıyaman",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.7648,
+      "longitude": 38.2786,
+      "population": 635169,
+      "plateNumber": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 3,
+      "name": "Afyonkarahisar",
+      "region": "Ege",
+      "latitude": 38.7507,
+      "longitude": 30.5567,
+      "population": 747555,
+      "plateNumber": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 4,
+      "name": "Ağrı",
+      "region": "Doğu Anadolu",
+      "latitude": 39.7191,
+      "longitude": 43.0503,
+      "population": 535435,
+      "plateNumber": 4,
+      "difficulty": "hard"
+    },
+    {
+      "id": 5,
+      "name": "Amasya",
+      "region": "Karadeniz",
+      "latitude": 40.6499,
+      "longitude": 35.8353,
+      "population": 334786,
+      "plateNumber": 5,
+      "difficulty": "hard"
+    },
+    {
+      "id": 6,
+      "name": "Ankara",
+      "region": "İç Anadolu",
+      "latitude": 39.9334,
+      "longitude": 32.8597,
+      "population": 5663322,
+      "plateNumber": 6,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "name": "Antalya",
+      "region": "Akdeniz",
+      "latitude": 36.8969,
+      "longitude": 30.7133,
+      "population": 2619832,
+      "plateNumber": 7,
+      "difficulty": "medium"
+    },
+    {
+      "id": 8,
+      "name": "Artvin",
+      "region": "Karadeniz",
+      "latitude": 41.1828,
+      "longitude": 41.8183,
+      "population": 170875,
+      "plateNumber": 8,
+      "difficulty": "hard"
+    },
+    {
+      "id": 9,
+      "name": "Aydın",
+      "region": "Ege",
+      "latitude": 37.8560,
+      "longitude": 27.8416,
+      "population": 1148241,
+      "plateNumber": 9,
+      "difficulty": "medium"
+    },
+    {
+      "id": 10,
+      "name": "Balıkesir",
+      "region": "Marmara",
+      "latitude": 39.6484,
+      "longitude": 27.8826,
+      "population": 1257590,
+      "plateNumber": 10,
+      "difficulty": "medium"
+    },
+    {
+      "id": 11,
+      "name": "Bilecik",
+      "region": "Marmara",
+      "latitude": 40.1553,
+      "longitude": 29.9833,
+      "population": 228673,
+      "plateNumber": 11,
+      "difficulty": "hard"
+    },
+    {
+      "id": 12,
+      "name": "Bingöl",
+      "region": "Doğu Anadolu",
+      "latitude": 38.8854,
+      "longitude": 40.4967,
+      "population": 281205,
+      "plateNumber": 12,
+      "difficulty": "hard"
+    },
+    {
+      "id": 13,
+      "name": "Bitlis",
+      "region": "Doğu Anadolu",
+      "latitude": 38.4001,
+      "longitude": 42.1069,
+      "population": 353988,
+      "plateNumber": 13,
+      "difficulty": "hard"
+    },
+    {
+      "id": 14,
+      "name": "Bolu",
+      "region": "Karadeniz",
+      "latitude": 40.5760,
+      "longitude": 31.5788,
+      "population": 320824,
+      "plateNumber": 14,
+      "difficulty": "hard"
+    },
+    {
+      "id": 15,
+      "name": "Burdur",
+      "region": "Akdeniz",
+      "latitude": 37.7200,
+      "longitude": 30.2900,
+      "population": 273799,
+      "plateNumber": 15,
+      "difficulty": "hard"
+    },
+    {
+      "id": 16,
+      "name": "Bursa",
+      "region": "Marmara",
+      "latitude": 40.1826,
+      "longitude": 29.0665,
+      "population": 3194720,
+      "plateNumber": 16,
+      "difficulty": "medium"
+    },
+    {
+      "id": 17,
+      "name": "Çanakkale",
+      "region": "Marmara",
+      "latitude": 40.1553,
+      "longitude": 26.4142,
+      "population": 557014,
+      "plateNumber": 17,
+      "difficulty": "medium"
+    },
+    {
+      "id": 18,
+      "name": "Çankırı",
+      "region": "İç Anadolu",
+      "latitude": 40.6013,
+      "longitude": 33.6134,
+      "population": 195789,
+      "plateNumber": 18,
+      "difficulty": "hard"
+    },
+    {
+      "id": 19,
+      "name": "Çorum",
+      "region": "Karadeniz",
+      "latitude": 40.5506,
+      "longitude": 34.9556,
+      "population": 536483,
+      "plateNumber": 19,
+      "difficulty": "hard"
+    },
+    {
+      "id": 20,
+      "name": "Denizli",
+      "region": "Ege",
+      "latitude": 37.7765,
+      "longitude": 29.0864,
+      "population": 1040915,
+      "plateNumber": 20,
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "name": "Diyarbakır",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.9144,
+      "longitude": 40.2306,
+      "population": 1783431,
+      "plateNumber": 21,
+      "difficulty": "medium"
+    },
+    {
+      "id": 22,
+      "name": "Edirne",
+      "region": "Marmara",
+      "latitude": 41.6818,
+      "longitude": 26.5623,
+      "population": 413903,
+      "plateNumber": 22,
+      "difficulty": "medium"
+    },
+    {
+      "id": 23,
+      "name": "Elazığ",
+      "region": "Doğu Anadolu",
+      "latitude": 38.6810,
+      "longitude": 39.2264,
+      "population": 591098,
+      "plateNumber": 23,
+      "difficulty": "hard"
+    },
+    {
+      "id": 24,
+      "name": "Erzincan",
+      "region": "Doğu Anadolu",
+      "latitude": 39.7500,
+      "longitude": 39.5000,
+      "population": 236034,
+      "plateNumber": 24,
+      "difficulty": "hard"
+    },
+    {
+      "id": 25,
+      "name": "Erzurum",
+      "region": "Doğu Anadolu",
+      "latitude": 39.9000,
+      "longitude": 41.2700,
+      "population": 762062,
+      "plateNumber": 25,
+      "difficulty": "medium"
+    },
+    {
+      "id": 26,
+      "name": "Eskişehir",
+      "region": "İç Anadolu",
+      "latitude": 39.7767,
+      "longitude": 30.5206,
+      "population": 888828,
+      "plateNumber": 26,
+      "difficulty": "medium"
+    },
+    {
+      "id": 27,
+      "name": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.0662,
+      "longitude": 37.3833,
+      "population": 2154051,
+      "plateNumber": 27,
+      "difficulty": "medium"
+    },
+    {
+      "id": 28,
+      "name": "Giresun",
+      "region": "Karadeniz",
+      "latitude": 40.9128,
+      "longitude": 38.3895,
+      "population": 448721,
+      "plateNumber": 28,
+      "difficulty": "hard"
+    },
+    {
+      "id": 29,
+      "name": "Gümüşhane",
+      "region": "Karadeniz",
+      "latitude": 40.4386,
+      "longitude": 39.5086,
+      "population": 151449,
+      "plateNumber": 29,
+      "difficulty": "hard"
+    },
+    {
+      "id": 30,
+      "name": "Hakkari",
+      "region": "Doğu Anadolu",
+      "latitude": 37.5833,
+      "longitude": 43.7333,
+      "population": 287535,
+      "plateNumber": 30,
+      "difficulty": "hard"
+    },
+    {
+      "id": 31,
+      "name": "Hatay",
+      "region": "Akdeniz",
+      "latitude": 36.4018,
+      "longitude": 36.3498,
+      "population": 1659320,
+      "plateNumber": 31,
+      "difficulty": "medium"
+    },
+    {
+      "id": 32,
+      "name": "Isparta",
+      "region": "Akdeniz",
+      "latitude": 37.7648,
+      "longitude": 30.5566,
+      "population": 441412,
+      "plateNumber": 32,
+      "difficulty": "hard"
+    },
+    {
+      "id": 33,
+      "name": "Mersin",
+      "region": "Akdeniz",
+      "latitude": 36.8000,
+      "longitude": 34.6333,
+      "population": 1868757,
+      "plateNumber": 33,
+      "difficulty": "medium"
+    },
+    {
+      "id": 34,
+      "name": "İstanbul",
+      "region": "Marmara",
+      "latitude": 41.0082,
+      "longitude": 28.9784,
+      "population": 15519267,
+      "plateNumber": 34,
+      "difficulty": "easy"
+    },
+    {
+      "id": 35,
+      "name": "İzmir",
+      "region": "Ege",
+      "latitude": 38.4192,
+      "longitude": 27.1287,
+      "population": 4394694,
+      "plateNumber": 35,
+      "difficulty": "easy"
+    },
+    {
+      "id": 36,
+      "name": "Kars",
+      "region": "Doğu Anadolu",
+      "latitude": 40.6167,
+      "longitude": 43.1167,
+      "population": 285410,
+      "plateNumber": 36,
+      "difficulty": "hard"
+    },
+    {
+      "id": 37,
+      "name": "Kastamonu",
+      "region": "Karadeniz",
+      "latitude": 41.3887,
+      "longitude": 33.7827,
+      "population": 383373,
+      "plateNumber": 37,
+      "difficulty": "hard"
+    },
+    {
+      "id": 38,
+      "name": "Kayseri",
+      "region": "İç Anadolu",
+      "latitude": 38.7312,
+      "longitude": 35.4787,
+      "population": 1421362,
+      "plateNumber": 38,
+      "difficulty": "medium"
+    },
+    {
+      "id": 39,
+      "name": "Kırklareli",
+      "region": "Marmara",
+      "latitude": 41.7333,
+      "longitude": 27.2167,
+      "population": 361836,
+      "plateNumber": 39,
+      "difficulty": "hard"
+    },
+    {
+      "id": 40,
+      "name": "Kırşehir",
+      "region": "İç Anadolu",
+      "latitude": 39.1425,
+      "longitude": 34.1709,
+      "population": 242938,
+      "plateNumber": 40,
+      "difficulty": "hard"
+    },
+    {
+      "id": 41,
+      "name": "Kocaeli",
+      "region": "Marmara",
+      "latitude": 40.8533,
+      "longitude": 29.8815,
+      "population": 1953035,
+      "plateNumber": 41,
+      "difficulty": "hard"
+    },
+    {
+      "id": 42,
+      "name": "Konya",
+      "region": "İç Anadolu",
+      "latitude": 37.8667,
+      "longitude": 32.4833,
+      "population": 2232374,
+      "plateNumber": 42,
+      "difficulty": "medium"
+    },
+    {
+      "id": 43,
+      "name": "Kütahya",
+      "region": "Ege",
+      "latitude": 39.4167,
+      "longitude": 29.9833,
+      "population": 579257,
+      "plateNumber": 43,
+      "difficulty": "hard"
+    },
+    {
+      "id": 44,
+      "name": "Malatya",
+      "region": "Doğu Anadolu",
+      "latitude": 38.3552,
+      "longitude": 38.3095,
+      "population": 812580,
+      "plateNumber": 44,
+      "difficulty": "hard"
+    },
+    {
+      "id": 45,
+      "name": "Manisa",
+      "region": "Ege",
+      "latitude": 38.6191,
+      "longitude": 27.4289,
+      "population": 1440611,
+      "plateNumber": 45,
+      "difficulty": "medium"
+    },
+    {
+      "id": 46,
+      "name": "Kahramanmaraş",
+      "region": "Akdeniz",
+      "latitude": 37.5858,
+      "longitude": 36.9371,
+      "population": 1168163,
+      "plateNumber": 46,
+      "difficulty": "hard"
+    },
+    {
+      "id": 47,
+      "name": "Mardin",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.3212,
+      "longitude": 40.7245,
+      "population": 854716,
+      "plateNumber": 47,
+      "difficulty": "hard"
+    },
+    {
+      "id": 48,
+      "name": "Muğla",
+      "region": "Ege",
+      "latitude": 37.2153,
+      "longitude": 28.3636,
+      "population": 1000773,
+      "plateNumber": 48,
+      "difficulty": "medium"
+    },
+    {
+      "id": 49,
+      "name": "Muş",
+      "region": "Doğu Anadolu",
+      "latitude": 38.7432,
+      "longitude": 41.5064,
+      "population": 408728,
+      "plateNumber": 49,
+      "difficulty": "hard"
+    },
+    {
+      "id": 50,
+      "name": "Nevşehir",
+      "region": "İç Anadolu",
+      "latitude": 38.6939,
+      "longitude": 34.6857,
+      "population": 302648,
+      "plateNumber": 50,
+      "difficulty": "hard"
+    },
+    {
+      "id": 51,
+      "name": "Niğde",
+      "region": "İç Anadolu",
+      "latitude": 37.9667,
+      "longitude": 34.6833,
+      "population": 364707,
+      "plateNumber": 51,
+      "difficulty": "hard"
+    },
+    {
+      "id": 52,
+      "name": "Ordu",
+      "region": "Karadeniz",
+      "latitude": 40.9839,
+      "longitude": 37.8764,
+      "population": 771932,
+      "plateNumber": 52,
+      "difficulty": "hard"
+    },
+    {
+      "id": 53,
+      "name": "Rize",
+      "region": "Karadeniz",
+      "latitude": 41.0201,
+      "longitude": 40.5234,
+      "population": 348608,
+      "plateNumber": 53,
+      "difficulty": "hard"
+    },
+    {
+      "id": 54,
+      "name": "Sakarya",
+      "region": "Marmara",
+      "latitude": 40.6940,
+      "longitude": 30.4358,
+      "population": 1042649,
+      "plateNumber": 54,
+      "difficulty": "medium"
+    },
+    {
+      "id": 55,
+      "name": "Samsun",
+      "region": "Karadeniz",
+      "latitude": 41.2928,
+      "longitude": 36.3313,
+      "population": 1348542,
+      "plateNumber": 55,
+      "difficulty": "medium"
+    },
+    {
+      "id": 56,
+      "name": "Siirt",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.9333,
+      "longitude": 41.9500,
+      "population": 331670,
+      "plateNumber": 56,
+      "difficulty": "hard"
+    },
+    {
+      "id": 57,
+      "name": "Sinop",
+      "region": "Karadeniz",
+      "latitude": 42.0231,
+      "longitude": 35.1531,
+      "population": 219733,
+      "plateNumber": 57,
+      "difficulty": "hard"
+    },
+    {
+      "id": 58,
+      "name": "Sivas",
+      "region": "İç Anadolu",
+      "latitude": 39.7477,
+      "longitude": 37.0179,
+      "population": 646608,
+      "plateNumber": 58,
+      "difficulty": "hard"
+    },
+    {
+      "id": 59,
+      "name": "Tekirdağ",
+      "region": "Marmara",
+      "latitude": 40.9833,
+      "longitude": 27.5167,
+      "population": 1055412,
+      "plateNumber": 59,
+      "difficulty": "medium"
+    },
+    {
+      "id": 60,
+      "name": "Tokat",
+      "region": "Karadeniz",
+      "latitude": 40.3167,
+      "longitude": 36.5500,
+      "population": 596454,
+      "plateNumber": 60,
+      "difficulty": "hard"
+    },
+    {
+      "id": 61,
+      "name": "Trabzon",
+      "region": "Karadeniz",
+      "latitude": 41.0015,
+      "longitude": 39.7178,
+      "population": 807903,
+      "plateNumber": 61,
+      "difficulty": "medium"
+    },
+    {
+      "id": 62,
+      "name": "Tunceli",
+      "region": "Doğu Anadolu",
+      "latitude": 39.1079,
+      "longitude": 39.5401,
+      "population": 86076,
+      "plateNumber": 62,
+      "difficulty": "hard"
+    },
+    {
+      "id": 63,
+      "name": "Şanlıurfa",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.1591,
+      "longitude": 38.7969,
+      "population": 2115256,
+      "plateNumber": 63,
+      "difficulty": "hard"
+    },
+    {
+      "id": 64,
+      "name": "Uşak",
+      "region": "Ege",
+      "latitude": 38.6823,
+      "longitude": 29.4082,
+      "population": 367514,
+      "plateNumber": 64,
+      "difficulty": "hard"
+    },
+    {
+      "id": 65,
+      "name": "Van",
+      "region": "Doğu Anadolu",
+      "latitude": 38.4891,
+      "longitude": 43.4089,
+      "population": 1136757,
+      "plateNumber": 65,
+      "difficulty": "medium"
+    },
+    {
+      "id": 66,
+      "name": "Yozgat",
+      "region": "İç Anadolu",
+      "latitude": 39.8181,
+      "longitude": 34.8147,
+      "population": 424981,
+      "plateNumber": 66,
+      "difficulty": "hard"
+    },
+    {
+      "id": 67,
+      "name": "Zonguldak",
+      "region": "Karadeniz",
+      "latitude": 41.4564,
+      "longitude": 31.7987,
+      "population": 596892,
+      "plateNumber": 67,
+      "difficulty": "hard"
+    },
+    {
+      "id": 68,
+      "name": "Aksaray",
+      "region": "İç Anadolu",
+      "latitude": 38.3687,
+      "longitude": 34.0370,
+      "population": 429069,
+      "plateNumber": 68,
+      "difficulty": "hard"
+    },
+    {
+      "id": 69,
+      "name": "Bayburt",
+      "region": "Karadeniz",
+      "latitude": 40.2552,
+      "longitude": 40.2249,
+      "population": 84843,
+      "plateNumber": 69,
+      "difficulty": "hard"
+    },
+    {
+      "id": 70,
+      "name": "Karaman",
+      "region": "İç Anadolu",
+      "latitude": 37.1759,
+      "longitude": 33.2287,
+      "population": 253279,
+      "plateNumber": 70,
+      "difficulty": "hard"
+    },
+    {
+      "id": 71,
+      "name": "Kırıkkale",
+      "region": "İç Anadolu",
+      "latitude": 39.8468,
+      "longitude": 33.5153,
+      "population": 280234,
+      "plateNumber": 71,
+      "difficulty": "hard"
+    },
+    {
+      "id": 72,
+      "name": "Batman",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.8812,
+      "longitude": 41.1351,
+      "population": 634862,
+      "plateNumber": 72,
+      "difficulty": "hard"
+    },
+    {
+      "id": 73,
+      "name": "Şırnak",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.4187,
+      "longitude": 42.4918,
+      "population": 537762,
+      "plateNumber": 73,
+      "difficulty": "hard"
+    },
+    {
+      "id": 74,
+      "name": "Bartın",
+      "region": "Karadeniz",
+      "latitude": 41.5811,
+      "longitude": 32.4610,
+      "population": 198979,
+      "plateNumber": 74,
+      "difficulty": "hard"
+    },
+    {
+      "id": 75,
+      "name": "Ardahan",
+      "region": "Doğu Anadolu",
+      "latitude": 41.1105,
+      "longitude": 42.7022,
+      "population": 96161,
+      "plateNumber": 75,
+      "difficulty": "hard"
+    },
+    {
+      "id": 76,
+      "name": "Iğdır",
+      "region": "Doğu Anadolu",
+      "latitude": 39.8880,
+      "longitude": 44.0048,
+      "population": 201314,
+      "plateNumber": 76,
+      "difficulty": "hard"
+    },
+    {
+      "id": 77,
+      "name": "Yalova",
+      "region": "Marmara",
+      "latitude": 40.6500,
+      "longitude": 29.2667,
+      "population": 276050,
+      "plateNumber": 77,
+      "difficulty": "hard"
+    },
+    {
+      "id": 78,
+      "name": "Karabük",
+      "region": "Karadeniz",
+      "latitude": 41.2061,
+      "longitude": 32.6204,
+      "population": 248014,
+      "plateNumber": 78,
+      "difficulty": "hard"
+    },
+    {
+      "id": 79,
+      "name": "Kilis",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 36.7184,
+      "longitude": 37.1212,
+      "population": 142490,
+      "plateNumber": 79,
+      "difficulty": "hard"
+    },
+    {
+      "id": 80,
+      "name": "Osmaniye",
+      "region": "Akdeniz",
+      "latitude": 37.0742,
+      "longitude": 36.1763,
+      "population": 559405,
+      "plateNumber": 80,
+      "difficulty": "hard"
+    },
+    {
+      "id": 81,
+      "name": "Düzce",
+      "region": "Karadeniz",
+      "latitude": 40.8438,
+      "longitude": 31.1565,
+      "population": 405140,
+      "plateNumber": 81,
+      "difficulty": "hard"
+    }
+  ]
+}

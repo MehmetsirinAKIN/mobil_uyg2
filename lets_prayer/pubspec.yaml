@@ -1,0 +1,74 @@
+name: lets_prayer
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  audioplayers: ^5.2.0
+  collection: ^1.18.0
+  flutter_svg: ^2.0.7
+  flutter_tts: ^4.0.2
+  shared_preferences: ^2.2.2
+  http: ^1.2.0
+  flutter_local_notifications: ^17.2.1
+  intl: ^0.19.0
+  timezone: ^0.9.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/cami2.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # 🔹 Görseller
+    - assets/images/seccade.png
+    - assets/images/kiyam_el_bagli.png
+    - assets/images/ruku2.png
+    - assets/images/secde2.png
+    - assets/images/oturus2.png
+    - assets/images/selam_sag2.png
+    - assets/images/selam_sol2.png
+    - assets/images/niyet_abdest.png
+    - assets/images/eller_yikama.png
+    - assets/images/agiz_burun_yikama.png
+    - assets/images/kol_yikama.png
+    - assets/images/yuz_yikama.png
+    - assets/images/bas_mesh.png
+    - assets/images/kulak_yikama.png
+    - assets/images/ayak_yikama.png
+    - assets/images/kiyam2.png
+    - assets/images/niyet.png
+    - assets/images/tekbir2.png
+    - assets/images/dua2.png
+    - assets/images/fatiha.png
+    - assets/images/kabe.jpg
+    - assets/images/cami.jpeg
+    - assets/images/cami2.jpg
+    - assets/images/cami3.jpg
+    - assets/images/cami4.jpg
+
+    # 🔊 Ses Dosyaları
+    - assets/audio/niyet.mp3
+    - assets/audio/eller.mp3
+    - assets/audio/agiz.mp3
+    - assets/audio/kol.mp3
+    - assets/audio/yuz.mp3
+    - assets/audio/bas.mp3
+    - assets/audio/kulak.mp3
+    - assets/audio/ayak.mp3

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Türkiye sınırları -->
+  <path d="M 180 240 
+           L 210 210 
+           L 270 195 
+           L 330 187 
+           L 390 180 
+           L 450 172 
+           L 510 165 
+           L 570 162 
+           L 630 159 
+           L 690 156 
+           L 750 153 
+           L 810 156 
+           L 870 162 
+           L 930 168 
+           L 990 177 
+           L 1050 187 
+           L 1080 202 
+           L 1095 225 
+           L 1102 255 
+           L 1095 285 
+           L 1080 315 
+           L 1050 345 
+           L 1020 367 
+           L 990 382 
+           L 960 397 
+           L 930 405 
+           L 900 412 
+           L 870 420 
+           L 840 427 
+           L 810 435 
+           L 780 442 
+           L 750 450 
+           L 720 457 
+           L 690 465 
+           L 660 472 
+           L 630 477 
+           L 600 480 
+           L 570 483 
+           L 540 486 
+           L 510 487 
+           L 480 488 
+           L 450 487 
+           L 420 486 
+           L 390 483 
+           L 360 480 
+           L 330 472 
+           L 300 465 
+           L 270 450 
+           L 240 427 
+           L 217 405 
+           L 202 375 
+           L 195 345 
+           L 187 315 
+           L 183 285 
+           L 180 255 
+           L 180 240 Z" 
+        fill="#f0f8f0" 
+        stroke="#2c3e50" 
+        stroke-width="2"/>
+
+  <!-- Ağrı Dağı (39.7016, 44.2982) - 5137m -->
+  <polygon points="1020,295 1030,275 1040,295 1035,305 1025,305" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  <circle cx="1030" cy="290" r="3" fill="#FFFFFF"/>
+  <text x="1045" y="285" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Ağrı Dağı</text>
+  <text x="1045" y="300" font-family="Arial" font-size="10" fill="#666">5137m</text>
+
+  <!-- Erciyes Dağı (38.5300, 35.4560) - 3916m -->
+  <polygon points="690,335 700,320 710,335 705,345 695,345" fill="#A0522D" stroke="#654321" stroke-width="2"/>
+  <circle cx="700" cy="330" r="2" fill="#FFFFFF"/>
+  <text x="715" y="325" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Erciyes</text>
+  <text x="715" y="340" font-family="Arial" font-size="10" fill="#666">3916m</text>
+
+  <!-- Uludağ (40.1000, 29.1000) - 2543m -->
+  <polygon points="360,270 370,255 380,270 375,280 365,280" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+  <text x="385" y="265" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Uludağ</text>
+  <text x="385" y="280" font-family="Arial" font-size="10" fill="#666">2543m</text>
+
+  <!-- Kaçkar Dağları (40.8333, 41.1333) - 3937m -->
+  <polygon points="950,250 965,230 980,250 975,265 955,265" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  <circle cx="965" cy="245" r="2" fill="#FFFFFF"/>
+  <text x="985" y="240" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Kaçkar</text>
+  <text x="985" y="255" font-family="Arial" font-size="10" fill="#666">3937m</text>
+
+  <!-- Süphan Dağı (38.9167, 42.8333) - 4058m -->
+  <polygon points="990,315 1000,295 1010,315 1005,325 995,325" fill="#8B4513" stroke="#654321" stroke-width="2"/>
+  <circle cx="1000" cy="310" r="2" fill="#FFFFFF"/>
+  <text x="1015" y="305" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Süphan</text>
+  <text x="1015" y="320" font-family="Arial" font-size="10" fill="#666">4058m</text>
+
+  <!-- Nemrut Dağı (37.9800, 38.7400) - 2134m -->
+  <polygon points="850,365 860,350 870,365 865,375 855,375" fill="#DEB887" stroke="#654321" stroke-width="2"/>
+  <text x="875" y="360" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Nemrut</text>
+  <text x="875" y="375" font-family="Arial" font-size="10" fill="#666">2134m</text>
+
+  <!-- Tahtalı Dağı (36.5000, 30.4667) - 2365m -->
+  <polygon points="430,440 440,425 450,440 445,450 435,450" fill="#DEB887" stroke="#654321" stroke-width="2"/>
+  <text x="455" y="435" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Tahtalı</text>
+  <text x="455" y="450" font-family="Arial" font-size="10" fill="#666">2365m</text>
+
+  <!-- Ilgaz Dağları (41.0500, 33.6500) - 2587m -->
+  <polygon points="580,260 590,245 600,260 595,270 585,270" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+  <text x="605" y="255" font-family="Arial" font-size="12" fill="#2c3e50" font-weight="bold">Ilgaz</text>
+  <text x="605" y="270" font-family="Arial" font-size="10" fill="#666">2587m</text>
+
+  <!-- Honaz Dağı (37.7500, 29.2500) - 2571m -->
+  <polygon points="350,385 360,370 370,385 365,395 355,395" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+  <text x="375" y="380" font-family="Arial" font-size="11" fill="#2c3e50">Honaz</text>
+  <text x="375" y="395" font-family="Arial" font-size="10" fill="#666">2571m</text>
+
+  <!-- Sandıras Dağı (37.0500, 28.8500) - 2295m -->
+  <polygon points="340,410 350,395 360,410 355,420 345,420" fill="#DEB887" stroke="#654321" stroke-width="2"/>
+  <text x="365" y="405" font-family="Arial" font-size="11" fill="#2c3e50">Sandıras</text>
+  <text x="365" y="420" font-family="Arial" font-size="10" fill="#666">2295m</text>
+
+  <!-- Köroğlu Dağları (40.5000, 31.5000) - 2499m -->
+  <polygon points="480,265 490,250 500,265 495,275 485,275" fill="#CD853F" stroke="#654321" stroke-width="2"/>
+  <text x="505" y="260" font-family="Arial" font-size="11" fill="#2c3e50">Köroğlu</text>
+  <text x="505" y="275" font-family="Arial" font-size="10" fill="#666">2499m</text>
+
+  <!-- Aladağlar (37.7500, 35.2500) - 3756m -->
+  <polygon points="680,385 690,365 700,385 695,400 685,400" fill="#A0522D" stroke="#654321" stroke-width="2"/>
+  <circle cx="690" cy="380" r="2" fill="#FFFFFF"/>
+  <text x="705" y="375" font-family="Arial" font-size="11" fill="#2c3e50">Aladağlar</text>
+  <text x="705" y="390" font-family="Arial" font-size="10" fill="#666">3756m</text>
+
+  <!-- Başlık -->
+  <text x="600" y="50" font-family="Arial" font-size="24" fill="#2c3e50" font-weight="bold" text-anchor="middle">Türkiye Dağları</text>
+  
+  <!-- Lejant -->
+  <g transform="translate(50, 480)">
+    <rect x="0" y="0" width="280" height="100" fill="white" stroke="#2c3e50" stroke-width="1" opacity="0.9"/>
+    <text x="10" y="20" font-family="Arial" font-size="14" fill="#2c3e50" font-weight="bold">Yükseklik Lejantı</text>
+    <polygon points="20,30 25,25 30,30 28,35 22,35" fill="#8B4513"/>
+    <circle cx="25" cy="30" r="2" fill="#FFFFFF"/>
+    <text x="35" y="35" font-family="Arial" font-size="12" fill="#2c3e50">4000m+ (Kar Örtülü)</text>
+    <polygon points="20,50 25,45 30,50 28,55 22,55" fill="#A0522D"/>
+    <text x="35" y="55" font-family="Arial" font-size="12" fill="#2c3e50">3000-4000m (Yüksek)</text>
+    <polygon points="20,70 25,65 30,70 28,75 22,75" fill="#CD853F"/>
+    <text x="35" y="75" font-family="Arial" font-size="12" fill="#2c3e50">2000-3000m (Orta)</text>
+  </g>
+</svg>

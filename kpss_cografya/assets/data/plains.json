@@ -1,0 +1,81 @@
+{
+  "plains": [
+    {
+      "id": 1,
+      "name": "Çukurova",
+      "region": "Akdeniz",
+      "latitude": 36.8000,
+      "longitude": 35.0000,
+      "area": 15000,
+      "rivers": ["Seyhan", "Ceyhan"],
+      "difficulty": "easy",
+      "description": "Türkiye'nin en verimli ovası"
+    },
+    {
+      "id": 2,
+      "name": "Konya Ovası",
+      "region": "İç Anadolu",
+      "latitude": 37.5000,
+      "longitude": 32.5000,
+      "area": 10000,
+      "rivers": [],
+      "difficulty": "medium",
+      "description": "İç Anadolu'nun büyük ovası"
+    },
+    {
+      "id": 3,
+      "name": "Menemen Ovası",
+      "region": "Ege",
+      "latitude": 38.6000,
+      "longitude": 27.0000,
+      "area": 1500,
+      "rivers": ["Gediz"],
+      "difficulty": "hard",
+      "description": "İzmir yakınındaki verimli ova"
+    },
+    {
+      "id": 4,
+      "name": "Bursa Ovası",
+      "region": "Marmara",
+      "latitude": 40.2000,
+      "longitude": 29.0000,
+      "area": 1200,
+      "rivers": [],
+      "difficulty": "hard",
+      "description": "Marmara'nın verimli ovası"
+    },
+    {
+      "id": 5,
+      "name": "Antalya Ovası",
+      "region": "Akdeniz",
+      "latitude": 36.7000,
+      "longitude": 30.8000,
+      "area": 1400,
+      "rivers": [],
+      "difficulty": "hard",
+      "description": "Akdeniz kıyısındaki ova"
+    },
+    {
+      "id": 6,
+      "name": "Erzurum Ovası",
+      "region": "Doğu Anadolu",
+      "latitude": 39.9000,
+      "longitude": 41.3000,
+      "area": 800,
+      "rivers": ["Karasu"],
+      "difficulty": "hard",
+      "description": "Yüksek rakımlı ova"
+    },
+    {
+      "id": 7,
+      "name": "Harran Ovası",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 36.8000,
+      "longitude": 39.0000,
+      "area": 2500,
+      "rivers": [],
+      "difficulty": "hard",
+      "description": "GAP projesinin önemli ovası"
+    }
+  ]
+}

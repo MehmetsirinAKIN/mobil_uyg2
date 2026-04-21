@@ -1,0 +1,92 @@
+{
+  "lakes": [
+    {
+      "id": 1,
+      "name": "Van Gölü",
+      "region": "Doğu Anadolu",
+      "latitude": 38.6500,
+      "longitude": 43.0000,
+      "area": 3755,
+      "type": "tuzlu",
+      "difficulty": "easy",
+      "description": "Türkiye'nin en büyük gölü"
+    },
+    {
+      "id": 2,
+      "name": "Tuz Gölü",
+      "region": "İç Anadolu",
+      "latitude": 38.7500,
+      "longitude": 33.3500,
+      "area": 1665,
+      "type": "tuzlu",
+      "difficulty": "medium",
+      "description": "Ankara-Konya arasındaki tuz gölü"
+    },
+    {
+      "id": 3,
+      "name": "Beyşehir Gölü",
+      "region": "İç Anadolu",
+      "latitude": 37.7000,
+      "longitude": 31.5000,
+      "area": 656,
+      "type": "tatlı",
+      "difficulty": "hard",
+      "description": "Türkiye'nin en büyük tatlı su gölü"
+    },
+    {
+      "id": 4,
+      "name": "Eğirdir Gölü",
+      "region": "Akdeniz",
+      "latitude": 37.8667,
+      "longitude": 30.8500,
+      "area": 482,
+      "type": "tatlı",
+      "difficulty": "hard",
+      "description": "Isparta'nın güzel gölü"
+    },
+    {
+      "id": 5,
+      "name": "Burdur Gölü",
+      "region": "Akdeniz",
+      "latitude": 37.7167,
+      "longitude": 30.1833,
+      "area": 200,
+      "type": "tuzlu",
+      "difficulty": "hard",
+      "description": "Burdur ilindeki tektonik göl"
+    },
+    {
+      "id": 6,
+      "name": "Sapanca Gölü",
+      "region": "Marmara",
+      "latitude": 40.6833,
+      "longitude": 30.2667,
+      "area": 45,
+      "type": "tatlı",
+      "difficulty": "medium",
+      "description": "Sakarya'nın güzel gölü"
+    },
+    {
+      "id": 7,
+      "name": "Abant Gölü",
+      "region": "Karadeniz",
+      "latitude": 40.6167,
+      "longitude": 31.2833,
+      "area": 1.28,
+      "type": "tatlı",
+      "difficulty": "hard",
+      "description": "Bolu'nun doğal güzelliği"
+    },
+    {
+      "id": 8,
+      "name": "Çıldır Gölü",
+      "region": "Doğu Anadolu",
+      "latitude": 41.1333,
+      "longitude": 43.1167,
+      "area": 123,
+      "type": "tatlı",
+      "difficulty": "hard",
+      "description": "Kars'taki buzla kaplanan göl"
+    }
+  ]
+}

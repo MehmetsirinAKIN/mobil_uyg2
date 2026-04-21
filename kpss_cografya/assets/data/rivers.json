@@ -1,0 +1,84 @@
+{
+  "rivers": [
+    {
+      "id": 1,
+      "name": "Kızılırmak",
+      "region": "İç Anadolu",
+      "length": 1355,
+      "source": "Kızıldağ",
+      "mouth": "Karadeniz",
+      "difficulty": "easy",
+      "description": "Türkiye'nin en uzun nehri"
+    },
+    {
+      "id": 2,
+      "name": "Sakarya Nehri",
+      "region": "Marmara",
+      "length": 824,
+      "source": "Afyon",
+      "mouth": "Karadeniz",
+      "difficulty": "medium",
+      "description": "Marmara Bölgesi'nin önemli nehri"
+    },
+    {
+      "id": 3,
+      "name": "Fırat Nehri",
+      "region": "Güneydoğu Anadolu",
+      "length": 1263,
+      "source": "Erzurum",
+      "mouth": "Basra Körfezi",
+      "difficulty": "easy",
+      "description": "Mezopotamya'nın önemli nehri"
+    },
+    {
+      "id": 4,
+      "name": "Dicle Nehri",
+      "region": "Güneydoğu Anadolu",
+      "length": 523,
+      "source": "Hazar Gölü",
+      "mouth": "Basra Körfezi",
+      "difficulty": "medium",
+      "description": "Fırat ile birleşen önemli nehir"
+    },
+    {
+      "id": 5,
+      "name": "Yeşilırmak",
+      "region": "Karadeniz",
+      "length": 519,
+      "source": "Kızıldağ",
+      "mouth": "Karadeniz",
+      "difficulty": "hard",
+      "description": "Karadeniz'e dökülen önemli nehir"
+    },
+    {
+      "id": 6,
+      "name": "Seyhan Nehri",
+      "region": "Akdeniz",
+      "length": 560,
+      "source": "Tahtalı Dağları",
+      "mouth": "Akdeniz",
+      "difficulty": "medium",
+      "description": "Adana ovasını sulayan nehir"
+    },
+    {
+      "id": 7,
+      "name": "Ceyhan Nehri",
+      "region": "Akdeniz",
+      "length": 509,
+      "source": "Binboğa Dağları",
+      "mouth": "Akdeniz",
+      "difficulty": "hard",
+      "description": "Çukurova'nın önemli nehri"
+    },
+    {
+      "id": 8,
+      "name": "Gediz Nehri",
+      "region": "Ege",
+      "length": 401,
+      "source": "Murat Dağı",
+      "mouth": "Ege Denizi",
+      "difficulty": "hard",
+      "description": "İzmir körfezine dökülen nehir"
+    }
+  ]
+}

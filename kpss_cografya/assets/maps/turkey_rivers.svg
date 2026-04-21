@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Türkiye sınırları -->
+  <path d="M 180 240 
+           L 210 210 
+           L 270 195 
+           L 330 187 
+           L 390 180 
+           L 450 172 
+           L 510 165 
+           L 570 162 
+           L 630 159 
+           L 690 156 
+           L 750 153 
+           L 810 156 
+           L 870 162 
+           L 930 168 
+           L 990 177 
+           L 1050 187 
+           L 1080 202 
+           L 1095 225 
+           L 1102 255 
+           L 1095 285 
+           L 1080 315 
+           L 1050 345 
+           L 1020 367 
+           L 990 382 
+           L 960 397 
+           L 930 405 
+           L 900 412 
+           L 870 420 
+           L 840 427 
+           L 810 435 
+           L 780 442 
+           L 750 450 
+           L 720 457 
+           L 690 465 
+           L 660 472 
+           L 630 477 
+           L 600 480 
+           L 570 483 
+           L 540 486 
+           L 510 487 
+           L 480 488 
+           L 450 487 
+           L 420 486 
+           L 390 483 
+           L 360 480 
+           L 330 472 
+           L 300 465 
+           L 270 450 
+           L 240 427 
+           L 217 405 
+           L 202 375 
+           L 195 345 
+           L 187 315 
+           L 183 285 
+           L 180 255 
+           L 180 240 Z" 
+        fill="#f8f9fa" 
+        stroke="#2c3e50" 
+        stroke-width="2"/>
+
+  <!-- Kızılırmak Nehri -->
+  <path d="M 450 300 Q 500 280 550 290 Q 600 300 650 280 Q 700 260 750 270 Q 800 280 850 260 Q 900 240 950 250 Q 980 260 1000 240" 
+        stroke="#3498db" 
+        stroke-width="4" 
+        fill="none"/>
+  <text x="700" y="250" font-family="Arial" font-size="14" fill="#2c3e50" font-weight="bold">Kızılırmak</text>
+
+  <!-- Sakarya Nehri -->
+  <path d="M 400 350 Q 450 330 500 340 Q 550 350 600 330 Q 650 310 700 320 Q 750 330 800 310 Q 830 300 850 280" 
+        stroke="#3498db" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="600" y="310" font-family="Arial" font-size="12" fill="#2c3e50">Sakarya</text>
+
+  <!-- Fırat Nehri -->
+  <path d="M 900 200 Q 920 220 940 240 Q 960 260 980 280 Q 1000 300 1020 320 Q 1040 340 1060 360" 
+        stroke="#e74c3c" 
+        stroke-width="4" 
+        fill="none"/>
+  <text x="950" y="190" font-family="Arial" font-size="14" fill="#2c3e50" font-weight="bold">Fırat</text>
+
+  <!-- Dicle Nehri -->
+  <path d="M 950 220 Q 970 240 990 260 Q 1010 280 1030 300 Q 1050 320 1070 340" 
+        stroke="#e74c3c" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="1000" y="210" font-family="Arial" font-size="12" fill="#2c3e50">Dicle</text>
+
+  <!-- Yeşilırmak -->
+  <path d="M 600 200 Q 650 190 700 200 Q 750 210 800 200 Q 850 190 900 200" 
+        stroke="#27ae60" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="750" y="190" font-family="Arial" font-size="12" fill="#2c3e50">Yeşilırmak</text>
+
+  <!-- Seyhan Nehri -->
+  <path d="M 700 400 Q 720 420 740 440 Q 760 460 780 470" 
+        stroke="#3498db" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="720" y="390" font-family="Arial" font-size="12" fill="#2c3e50">Seyhan</text>
+
+  <!-- Ceyhan Nehri -->
+  <path d="M 750 380 Q 770 400 790 420 Q 810 440 830 460" 
+        stroke="#3498db" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="770" y="370" font-family="Arial" font-size="12" fill="#2c3e50">Ceyhan</text>
+
+  <!-- Gediz Nehri -->
+  <path d="M 300 380 Q 350 370 400 380 Q 450 390 500 380" 
+        stroke="#9b59b6" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="400" y="370" font-family="Arial" font-size="12" fill="#2c3e50">Gediz</text>
+
+  <!-- Büyük Menderes -->
+  <path d="M 280 420 Q 330 410 380 420 Q 430 430 480 420" 
+        stroke="#9b59b6" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="380" y="410" font-family="Arial" font-size="12" fill="#2c3e50">B.Menderes</text>
+
+  <!-- Küçük Menderes -->
+  <path d="M 300 400 Q 340 390 380 400 Q 420 410 460 400" 
+        stroke="#9b59b6" 
+        stroke-width="2" 
+        fill="none"/>
+  <text x="380" y="390" font-family="Arial" font-size="10" fill="#2c3e50">K.Menderes</text>
+
+  <!-- Meriç Nehri -->
+  <path d="M 200 250 Q 220 260 240 270 Q 260 280 280 290" 
+        stroke="#34495e" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="220" y="240" font-family="Arial" font-size="12" fill="#2c3e50">Meriç</text>
+
+  <!-- Ergene Nehri -->
+  <path d="M 220 280 Q 250 290 280 300 Q 310 310 340 320" 
+        stroke="#34495e" 
+        stroke-width="2" 
+        fill="none"/>
+  <text x="280" y="270" font-family="Arial" font-size="10" fill="#2c3e50">Ergene</text>
+
+  <!-- Çoruh Nehri -->
+  <path d="M 1000 180 Q 1020 190 1040 200 Q 1060 210 1080 220" 
+        stroke="#16a085" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="1020" y="170" font-family="Arial" font-size="12" fill="#2c3e50">Çoruh</text>
+
+  <!-- Aras Nehri -->
+  <path d="M 1050 160 Q 1070 170 1090 180 Q 1110 190 1130 200" 
+        stroke="#e67e22" 
+        stroke-width="3" 
+        fill="none"/>
+  <text x="1070" y="150" font-family="Arial" font-size="12" fill="#2c3e50">Aras</text>
+
+  <!-- Göller -->
+  <!-- Van Gölü -->
+  <ellipse cx="1000" cy="320" rx="25" ry="15" fill="#3498db" opacity="0.7"/>
+  <text x="980" y="310" font-family="Arial" font-size="10" fill="#2c3e50">Van Gölü</text>
+
+  <!-- Tuz Gölü -->
+  <ellipse cx="600" cy="350" rx="15" ry="10" fill="#95a5a6" opacity="0.7"/>
+  <text x="580" y="340" font-family="Arial" font-size="10" fill="#2c3e50">Tuz Gölü</text>
+
+  <!-- Beyşehir Gölü -->
+  <ellipse cx="550" cy="380" rx="12" ry="8" fill="#3498db" opacity="0.7"/>
+  <text x="530" y="370" font-family="Arial" font-size="10" fill="#2c3e50">Beyşehir</text>
+
+  <!-- Eğirdir Gölü -->
+  <ellipse cx="520" cy="400" rx="10" ry="6" fill="#3498db" opacity="0.7"/>
+  <text x="500" y="390" font-family="Arial" font-size="10" fill="#2c3e50">Eğirdir</text>
+
+  <!-- Başlık -->
+  <text x="600" y="50" font-family="Arial" font-size="24" fill="#2c3e50" font-weight="bold" text-anchor="middle">Türkiye Akarsuları</text>
+  
+  <!-- Lejant -->
+  <g transform="translate(50, 500)">
+    <rect x="0" y="0" width="200" height="80" fill="white" stroke="#2c3e50" stroke-width="1" opacity="0.9"/>
+    <text x="10" y="20" font-family="Arial" font-size="14" fill="#2c3e50" font-weight="bold">Lejant</text>
+    <line x1="10" y1="35" x2="30" y2="35" stroke="#3498db" stroke-width="3"/>
+    <text x="35" y="40" font-family="Arial" font-size="12" fill="#2c3e50">Akarsular</text>
+    <ellipse cx="20" cy="55" rx="8" ry="5" fill="#3498db" opacity="0.7"/>
+    <text x="35" y="60" font-family="Arial" font-size="12" fill="#2c3e50">Göller</text>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+{
+  "mountains": [
+    {
+      "id": 1,
+      "name": "Ağrı Dağı",
+      "region": "Doğu Anadolu",
+      "latitude": 39.7016,
+      "longitude": 44.2982,
+      "height": 5137,
+      "difficulty": "easy",
+      "description": "Türkiye'nin en yüksek dağı"
+    },
+    {
+      "id": 2,
+      "name": "Erciyes Dağı",
+      "region": "İç Anadolu",
+      "latitude": 38.5300,
+      "longitude": 35.4560,
+      "height": 3916,
+      "difficulty": "medium",
+      "description": "Kayseri'nin simgesi olan yanardağ"
+    },
+    {
+      "id": 3,
+      "name": "Uludağ",
+      "region": "Marmara",
+      "latitude": 40.1000,
+      "longitude": 29.1000,
+      "height": 2543,
+      "difficulty": "easy",
+      "description": "Bursa'nın kayak merkezi"
+    },
+    {
+      "id": 4,
+      "name": "Kaçkar Dağları",
+      "region": "Karadeniz",
+      "latitude": 40.8333,
+      "longitude": 41.1333,
+      "height": 3937,
+      "difficulty": "hard",
+      "description": "Doğu Karadeniz'in yüksek dağları"
+    },
+    {
+      "id": 5,
+      "name": "Süphan Dağı",
+      "region": "Doğu Anadolu",
+      "latitude": 38.9167,
+      "longitude": 42.8333,
+      "height": 4058,
+      "difficulty": "hard",
+      "description": "Van Gölü yakınındaki yanardağ"
+    },
+    {
+      "id": 6,
+      "name": "Nemrut Dağı",
+      "region": "Güneydoğu Anadolu",
+      "latitude": 37.9800,
+      "longitude": 38.7400,
+      "height": 2134,
+      "difficulty": "medium",
+      "description": "Antik heykelleriyle ünlü"
+    },
+    {
+      "id": 7,
+      "name": "Tahtalı Dağı",
+      "region": "Akdeniz",
+      "latitude": 36.5000,
+      "longitude": 30.4667,
+      "height": 2365,
+      "difficulty": "medium",
+      "description": "Antalya'nın teleferikli dağı"
+    },
+    {
+      "id": 8,
+      "name": "Ilgaz Dağları",
+      "region": "Karadeniz",
+      "latitude": 41.0500,
+      "longitude": 33.6500,
+      "height": 2587,
+      "difficulty": "hard",
+      "description": "Kastamonu-Çankırı sınırında"
+    }
+  ]
+}
